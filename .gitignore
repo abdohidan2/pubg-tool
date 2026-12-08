@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+dist/
+build/
+installer_output/
+*.exe
+*.spec.bak
+tw_notify_state.json
+.venv/

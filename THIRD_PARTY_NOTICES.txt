@@ -1,0 +1,48 @@
+إشعارات الطرف الثالث — Third Party Notices
+PUBG Tool v2.6.6 — قناة ابداع تكنولوجي / TechWavehard
+================================================================================
+
+يستخدم هذا البرنامج المكونات التالية، ولكل منها رخصته وإشعاره:
+
+1) Android platform-tools (adb.exe, fastboot.exe, AdbWinApi.dll,
+   AdbWinUsbApi.dll) — تُوزَّع بجانب الأداة في مجلد platform-tools
+   (يدمجها ملف pubtool.iss في التسطيب)
+   ------------------------------------------------------------------
+   Copyright (C) The Android Open Source Project.
+   رخصة Apache 2.0 (http://www.apache.org/licenses/LICENSE-2.0).
+   تُوزَّع أدوات platform-tools وفق شروط ترخيص Android SDK وسهُ استخدام
+   القرصنة؛ الرخص والشروط:
+     https://developer.android.com/studio/terms
+     https://source.android.com/docs/setup/create/licenses
+   لا تُعدَّل هذه الملفات ولا تُفصل عن هذا التوزيع.
+
+2) Python + Tkinter (بيئة البناء فقط — تُدمج داخل EXE بواسطة PyInstaller)
+   ------------------------------------------------------------------
+   Python Software Foundation License (PSF) — https://www.python.org/psf/license/
+   Tcl/Tk — رخص BSD-style الخاصة بهما.
+   PyInstaller — رخصة GPL مع استثناء الربط (Bootloader Licensing)؛
+   الناتج النهائي (EXE) يبقى ملك صاحب التطبيق ولا يخضع لGPL.
+   https://pyinstaller.org/en/stable/license.html
+
+3) الخطوط (Fonts)
+   ------------------------------------------------------------------
+   لا يوزع هذا البرنامج أي ملف خط منذ v2.6.6 — الواجهة تستخدم خطوط
+   النظام المثبتة لدى المستخدم (DejaVu Sans على لينكس/الاختبار، Tahoma
+   على ويندوز كبديل مكافئ). DejaVu fonts رخصتها الحرة (Bitstream Vera
+   license / public domain parts) لكنها ليست جزءًا من هذا التوزيع.
+
+4) PySide6 / Qt 6 (محرك الواجهة الرسومية — منذ v2.8.1)
+   ------------------------------------------------------------------
+   © Qt Company ومساهمو المشروع — رخصة LGPL-3.0.
+   https://www.qt.io/  |  https://code.qt.io/
+   تُدمج مكتبات Qt داخل EXE عبر PyInstaller بلا تعديل، وتبقى شروط
+   LGPL منسوبة للمكتبة نفسها دون المساس بملكية بقية البرنامج.
+
+6) أيقونة واسم البرنامج
+   ------------------------------------------------------------------
+   ملك قناة ابداع تكنولوجي — TechWavehard. أسماء «PUBG» والعلامات
+   المرتبطة باللعبة ملك ناشرها (KRAFTON, Inc.) ولا تُعد إشعارًا
+   بتأييدها أو رعايتها لهذه الأداة.
+
+================================================================================
+أي ملفات أخرى في هذا التوزيع هي عمل أصلي للمالك وتخضع لملف LICENSE.txt.
